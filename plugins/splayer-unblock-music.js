@@ -1,8 +1,8 @@
 /**
- * @name        GD 网易云解锁
- * @id          top.imsyy.splayer.gd-unblock
+ * @name        网易云解锁
+ * @id          splayer-unblock-music
  * @version     1.0.0
- * @description 直接通过 GD 音乐台获取网易云播放地址
+ * @description 解锁网易云歌曲
  * @author      Xpercent
  * @type        source
  * @apiLevel    1
@@ -18,7 +18,7 @@ const GD_API = "https://music-api.gdstudio.xyz/api.php";
 splayer.register({
   sources: {
     wy: {
-      name: "GD 网易云解锁",
+      name: "网易云解锁",
       actions: ["musicUrl"],
       qualities: ["lq", "hq", "lossless", "hi-res"],
     },
