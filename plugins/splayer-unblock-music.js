@@ -1,6 +1,6 @@
 /**
  * @name        网易云解锁
- * @id          Xpercent.splayer-unblock-music
+ * @id          xpercent.splayer-unblock-music
  * @version     1.0.0
  * @description 解锁网易云歌曲
  * @author      Xpercent
